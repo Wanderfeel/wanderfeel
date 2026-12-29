@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>關於 KK｜Wanderfeel 漫遇</title>
+  <meta name="description" content="認識 Wanderfeel 漫遇的創辦人 KK：為什麼開始寫退休規劃、深度旅行、理財自主與生活嗜好。" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            wf: {
+              bg: '#FFFDF9',
+              peach: '#FFF2E6',
+              border: '#F0DFCE',
+              coral: '#D46A5E',
+              coralDark: '#BC5549',
+              gold: '#D99B4E',
+              navy: '#1E3A4C',
+              navyLight: '#2B5068',
+              ink: '#1C2833',
+              muted: '#5D6D7E'
+            }
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;600;700&family=Noto+Serif+TC:wght@600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet" />
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body class="bg-wf-bg text-wf-ink selection:bg-wf-coral selection:text-white">
+
+  <div id="lang-toast" class="hidden fixed bottom-5 right-5 z-50 bg-wf-navy text-white text-sm px-5 py-3 rounded-2xl shadow-xl border border-white/15">
+    English edition (<code class="text-wf-gold">/en/</code>) is coming soon!
+  </div>
+
+  <!-- Navigation -->
+  <header class="sticky top-0 z-40 bg-wf-bg/95 backdrop-blur-md border-b border-wf-border">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-20">
+        <a href="index.html" class="flex items-center gap-3 group">
+          <div class="w-10 h-10 rounded-full bg-wf-coral text-white flex items-center justify-center shadow-sm group-hover:bg-wf-navy transition-colors">
+            <span class="font-editorial font-bold text-lg leading-none">W</span>
+          </div>
+          <div class="flex flex-col">
+            <div class="flex items-baseline gap-2">
+              <span class="font-editorial font-bold text-xl tracking-wide text-wf-navy leading-none">Wanderfeel</span>
+              <span class="text-sm font-bold text-wf-coral tracking-wider">漫遇</span>
+            </div>
+            <span class="text-[11px] text-wf-muted tracking-wide mt-0.5">在日常與遠方，遇見美好與驚喜</span>
+          </div>
+        </a>
+
+        <nav class="hidden lg:flex items-center space-x-7 text-sm font-medium text-wf-muted">
+          <a href="index.html" class="hover:text-wf-coral transition-colors">首頁</a>
+          <a href="index.html?pillar=retirement#articles" class="hover:text-wf-coral transition-colors">退休規劃</a>
+          <a href="index.html?pillar=travel#articles" class="hover:text-wf-coral transition-colors">深度旅行</a>
+          <a href="index.html?pillar=finance#articles" class="hover:text-wf-coral transition-colors">理財自主</a>
+          <a href="index.html?pillar=hobbies#articles" class="hover:text-wf-coral transition-colors">生活嗜好</a>
+          <a href="about.html" class="text-wf-coral font-semibold">關於 KK</a>
+        </nav>
+
+        <div class="flex items-center gap-3">
+          <button type="button" data-lang-coming-soon class="hidden sm:inline-flex items-center gap-1 text-xs font-semibold px-3 py-1.5 rounded-full border border-wf-border text-wf-muted hover:border-wf-coral hover:text-wf-coral transition-colors">
+            <i data-lucide="globe" class="w-3.5 h-3.5"></i>
+            EN
+          </button>
+          <a href="index.html#newsletter" class="hidden sm:inline-flex items-center gap-1.5 bg-wf-navy hover:bg-wf-navyLight text-white text-sm font-medium px-5 py-2.5 rounded-full transition-all">
+            訂閱電子報
+          </a>
+          <button id="mobile-menu-btn" type="button" class="lg:hidden p-2 rounded-xl text-wf-navy hover:bg-wf-peach" aria-label="開啟選單" aria-expanded="false">
+            <i data-lucide="menu" class="w-6 h-6"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div id="mobile-menu" class="hidden lg:hidden bg-wf-bg border-t border-wf-border px-4 pt-3 pb-6 space-y-1.5 shadow-lg">
+      <a href="index.html" class="block px-3.5 py-2.5 rounded-xl text-base font-medium text-wf-navy hover:bg-wf-peach">首頁</a>
+      <a href="index.html?pillar=retirement#articles" class="block px-3.5 py-2.5 rounded-xl text-base font-medium text-wf-navy hover:bg-wf-peach">退休規劃</a>
+      <a href="index.html?pillar=travel#articles" class="block px-3.5 py-2.5 rounded-xl text-base font-medium text-wf-navy hover:bg-wf-peach">深度旅行</a>
+      <a href="index.html?pillar=finance#articles" class="block px-3.5 py-2.5 rounded-xl text-base font-medium text-wf-navy hover:bg-wf-peach">理財自主</a>
+      <a href="index.html?pillar=hobbies#articles" class="block px-3.5 py-2.5 rounded-xl text-base font-medium text-wf-navy hover:bg-wf-peach">生活嗜好</a>
+      <a href="about.html" class="block px-3.5 py-2.5 rounded-xl text-base font-semibold text-wf-coral bg-wf-peach/60">關於 KK</a>
+    </div>
+  </header>
+
+  <main class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-14 lg:py-20">
+    <!-- Hero Intro -->
+    <div class="text-center max-w-2xl mx-auto mb-12">
+      <span class="inline-flex items-center gap-1.5 text-xs font-bold tracking-wider uppercase px-3.5 py-1 rounded-full bg-wf-peach text-wf-coral mb-4">
+        Nice to meet you
+      </span>
+      <h1 class="font-editorial text-3xl sm:text-5xl font-bold text-wf-navy mb-5 leading-tight">
+        嗨，我是 KK。<br>像妳住在隔壁的好鄰居。
+      </h1>
+      <p class="text-base sm:text-lg text-wf-muted leading-relaxed">
+        歡迎來到 <strong>Wanderfeel 漫遇</strong>——一個關於「美好與驚喜」的女性退休與生活筆記。
+      </p>
+    </div>
+
+    <!-- Story Card -->
+    <div class="bg-white rounded-3xl border border-wf-border p-8 sm:p-12 shadow-sm wf-prose">
+      <div class="flex flex-col sm:flex-row items-start sm:items-center gap-5 pb-8 mb-8 border-b border-wf-border">
+        <div class="w-20 h-20 rounded-full bg-gradient-to-br from-wf-coral to-wf-gold text-white flex items-center justify-center font-editorial font-bold text-2xl shrink-0 shadow-md">
+          KK
+        </div>
+        <div>
+          <h2 class="!mt-0 !mb-1 !border-0 !pb-0 !text-2xl">為什麼創辦 Wanderfeel 漫遇？</h2>
+          <p class="!mb-0 text-sm text-wf-muted">把旅行的好奇心、理財的安心感與生活嗜好的溫度，放在同一個地方。</p>
+        </div>
+      </div>
+
+      <p>
+        忙碌了大半輩子，身邊越來越多的女性朋友開始在下午茶時聊起同一件事：「再過幾年退休，除了存夠錢，日子到底要怎麼過才不會無聊？」
+      </p>
+      <p>
+        我發現市面上的退休資訊，不是太嚴肅、像在看醫療或養老手冊，就是把焦點只放在高風險投資。其實我們這個階段的女生，依然熱愛探索世界、依然喜歡學習新事物、依然想擁有經濟自主的底氣，也更懂得珍惜日常裡的<strong>美好與驚喜</strong>。
+      </p>
+      <p>
+        這就是 <strong>Wanderfeel 漫遇</strong> 誕生的原因：<em>Wander</em> 是對世界保持走出去的好奇，<em>Feel</em> 是細心感受生活裡的每一份悸動。
+      </p>
+
+      <blockquote>
+        我不是高高在上的專家，只是走得比妳早半步的鄰居朋友。哪個旅行 App 真的好用、哪套現金流分帳最省心、哪門新興趣最容易上手，我都會先自己試過，再誠實寫下來分享給妳。
+      </blockquote>
+
+      <h3>在 Wanderfeel 漫遇，我們一起探索四個方向</h3>
+      <ul>
+        <li><strong>退休規劃：</strong>打破對退休的焦慮，把突然多出來的自由時間，安排成有節奏、有期待的生活。</li>
+        <li><strong>深度旅行：</strong>不趕景點、不委屈自己的亞洲與國際自由行，從行程工具實測到獨旅安全清單。</li>
+        <li><strong>理財自主：</strong>以白話分享退休前的現金流整理與旅行預算配置，讓每一趟出發都花得心安理得。</li>
+        <li><strong>生活嗜好：</strong>重新當一次初學者，從手沖咖啡、手機攝影、閱讀到各種療癒小興趣，為日常注入新鮮感。</li>
+      </ul>
+
+      <h3>聯絡 KK 與合作洽詢</h3>
+      <p>
+        如果妳有任何想看的主題、旅行心得想交流，或是品牌合作與撰稿邀約，隨時歡迎寫信給我！（上線前請將下方佔位聯絡方式換成妳專屬的公開信箱與社群帳號。）
+      </p>
+
+      <div class="not-prose grid sm:grid-cols-2 gap-4 mt-6">
+        <div class="p-5 rounded-2xl bg-wf-peach/70 border border-wf-border">
+          <div class="text-xs font-bold uppercase tracking-wider text-wf-coral mb-1">電子信箱 Email</div>
+          <!-- EDIT: Replace with your public Wanderfeel email when ready -->
+          <p class="font-semibold text-wf-navy text-sm">hello@wanderfeel.com（待啟用）</p>
+          <p class="text-xs text-wf-muted mt-1">讀者來信、旅行交流或品牌合作</p>
+        </div>
+        <div class="p-5 rounded-2xl bg-wf-peach/70 border border-wf-border">
+          <div class="text-xs font-bold uppercase tracking-wider text-wf-coral mb-1">社群追蹤 Social</div>
+          <!-- EDIT: Replace with your Instagram / Threads / YouTube handles -->
+          <p class="font-semibold text-wf-navy text-sm">Instagram / Threads: @wanderfeel.asia</p>
+          <p class="text-xs text-wf-muted mt-1">日常隨拍、旅行小發現與新文章通知</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="mt-10 text-center">
+      <a href="index.html#articles" class="inline-flex items-center gap-2 bg-wf-coral hover:bg-wf-coralDark text-white font-semibold px-7 py-3.5 rounded-full shadow-md transition-all">
+        回到首頁看文章
+        <i data-lucide="arrow-right" class="w-4 h-4"></i>
+      </a>
+    </div>
+  </main>
+
+  <footer class="bg-wf-peach/60 border-t border-wf-border text-wf-muted py-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-3 text-xs">
+      <p>© 2026 Wanderfeel 漫遇 by KK. All rights reserved.</p>
+      <div class="flex items-center gap-5">
+        <a href="index.html" class="hover:text-wf-coral">首頁</a>
+        <a href="about.html" class="hover:text-wf-coral">關於 KK</a>
+        <a href="disclosure.html" class="hover:text-wf-coral">聯盟聲明與免責條款</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/site.js"></script>
+</body>
+</html>

@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<!--
+  ===================================================================
+  Wanderfeel 漫遇 — 新文章複製範本 (Article Starter Template)
+  使用步驟：
+  1. 複製這個檔案，重新命名為英文小寫檔名（例如 kyoto-solo-guide.html）。
+  2. 修改下方標有 [EDIT] 的標題、分類、日期、封面圖與內文。
+  3. 到首頁 index.html 複製一張 <article data-pillar-card="..."> 卡片連過來。
+  ===================================================================
+-->
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- [EDIT] 文章標題與 SEO 描述 -->
+  <title>文章標題放在這裡｜Wanderfeel 漫遇</title>
+  <meta name="description" content="在這裡寫 1 至 2 句簡短摘要，方便 Google 搜尋引擎顯示。" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            wf: {
+              bg: '#FFFDF9', peach: '#FFF2E6', border: '#F0DFCE',
+              coral: '#D46A5E', coralDark: '#BC5549', gold: '#D99B4E',
+              navy: '#1E3A4C', navyLight: '#2B5068', ink: '#1C2833', muted: '#5D6D7E'
+            }
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;600;700&family=Noto+Serif+TC:wght@600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet" />
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="stylesheet" href="../assets/styles.css" />
+</head>
+<body class="bg-wf-bg text-wf-ink selection:bg-wf-coral selection:text-white">
+  <div id="reading-progress"></div>
+
+  <header class="sticky top-0 z-40 bg-wf-bg/95 backdrop-blur-md border-b border-wf-border">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-20">
+        <a href="../index.html" class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-full bg-wf-coral text-white flex items-center justify-center shadow-sm">
+            <span class="font-editorial font-bold text-lg leading-none">W</span>
+          </div>
+          <div class="flex items-baseline gap-2">
+            <span class="font-editorial font-bold text-xl tracking-wide text-wf-navy leading-none">Wanderfeel</span>
+            <span class="text-sm font-bold text-wf-coral tracking-wider">漫遇</span>
+          </div>
+        </a>
+        <a href="../index.html#articles" class="text-xs sm:text-sm font-semibold text-wf-navy hover:text-wf-coral inline-flex items-center gap-1">
+          <i data-lucide="arrow-left" class="w-4 h-4"></i> 返回所有文章
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-16">
+    <div class="mb-8">
+      <!-- [EDIT] 分類標籤（退休規劃 / 深度旅行 / 理財自主 / 生活嗜好） -->
+      <div class="inline-flex items-center gap-2 text-xs font-bold px-3.5 py-1 rounded-full bg-wf-peach text-wf-coral mb-4">
+        <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>
+        分類名稱 · 小標籤
+      </div>
+      <!-- [EDIT] 主標題 -->
+      <h1 class="font-editorial text-3xl sm:text-4xl lg:text-5xl font-bold text-wf-navy leading-tight mb-5">
+        在這裡輸入吸引人的文章標題
+      </h1>
+      <!-- [EDIT] 日期與閱讀時間 -->
+      <div class="flex flex-wrap items-center gap-4 text-sm text-wf-muted pb-6 border-b border-wf-border">
+        <span class="flex items-center gap-1.5"><i data-lucide="user" class="w-4 h-4 text-wf-coral"></i> 作者：KK</span>
+        <span>•</span>
+        <span class="flex items-center gap-1.5"><i data-lucide="calendar" class="w-4 h-4 text-wf-gold"></i> 2027 年 1 月 1 日</span>
+        <span>•</span>
+        <span class="flex items-center gap-1.5"><i data-lucide="clock" class="w-4 h-4 text-wf-navy"></i> 閱讀時間 5 分鐘</span>
+      </div>
+    </div>
+
+    <!-- [EDIT] 封面照片（可換成自己的照片路徑 ../images/photo.jpg 或 Unsplash 連結） -->
+    <div class="rounded-3xl overflow-hidden border border-wf-border shadow-md mb-10 aspect-[16/9] bg-gradient-to-br from-wf-coral to-wf-gold">
+      <img
+        src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1400&q=80"
+        onerror="this.style.display='none'"
+        alt="文章封面說明文字"
+        class="w-full h-full object-cover"
+      />
+    </div>
+
+    <!-- [EDIT] 文章正文區 -->
+    <article class="wf-prose">
+      <blockquote>
+        這裡放一段引言或開場金句，像和鄰居朋友喝咖啡聊天一樣自然開場。
+      </blockquote>
+
+      <p>第一段正文寫在這裡，分享妳的故事背景或想解決的問題。</p>
+
+      <h2>第一個小標題</h2>
+      <p>展開妳的親身經驗、步驟或心得。</p>
+      <ul>
+        <li>重點清單項目一</li>
+        <li>重點清單項目二</li>
+      </ul>
+
+      <h2>第二個小標題</h2>
+      <p>補充實用的小技巧或提醒。</p>
+
+      <!-- [OPTIONAL] 聯盟推薦卡片（如本篇有推薦好物或工具可保留，沒有可直接整段刪除） -->
+      <section class="not-prose mt-10 pt-8 border-t border-wf-border">
+        <div class="affiliate-card rounded-2xl p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-5">
+          <div>
+            <span class="text-[11px] font-bold uppercase tracking-wider text-wf-coral">KK 推薦好物</span>
+            <h3 class="font-editorial text-xl font-bold text-wf-navy mt-1 mb-1.5">產品或服務名稱</h3>
+            <p class="text-xs text-wf-muted leading-relaxed">一兩句話說明妳為什麼推薦它、適合哪種情境。</p>
+          </div>
+          <a href="#" target="_blank" rel="sponsored noopener noreferrer" class="affiliate-btn inline-flex items-center justify-center gap-1.5 text-xs font-semibold px-5 py-2.5 rounded-full whitespace-nowrap shrink-0">
+            前往查看 <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+          </a>
+        </div>
+      </section>
+    </article>
+  </main>
+
+  <footer class="bg-wf-peach/60 border-t border-wf-border text-wf-muted py-8 mt-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-3 text-xs">
+      <p>© 2026 Wanderfeel 漫遇 by KK. All rights reserved.</p>
+      <div class="flex items-center gap-5">
+        <a href="../index.html" class="hover:text-wf-coral">首頁</a>
+        <a href="../about.html" class="hover:text-wf-coral">關於 KK</a>
+        <a href="../disclosure.html" class="hover:text-wf-coral">聯盟聲明與免責條款</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/site.js"></script>
+</body>
+</html>

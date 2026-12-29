@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2026 必用 5 大免費行程規劃工具：一個人出發也輕鬆上手｜Wanderfeel 漫遇</title>
+  <meta name="description" content="KK 親身實測 5 款最受歡迎的免費旅遊行程規劃網站與 App：Wanderlog、去趣 chicTrip、Funliday、TripIt 與 Google My Maps，幫妳輕鬆排出不走回頭路的優雅旅程。" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            wf: {
+              bg: '#FFFDF9', peach: '#FFF2E6', border: '#F0DFCE',
+              coral: '#D46A5E', coralDark: '#BC5549', gold: '#D99B4E',
+              navy: '#1E3A4C', navyLight: '#2B5068', ink: '#1C2833', muted: '#5D6D7E'
+            }
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;600;700&family=Noto+Serif+TC:wght@600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet" />
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="stylesheet" href="../assets/styles.css" />
+</head>
+<body class="bg-wf-bg text-wf-ink selection:bg-wf-coral selection:text-white">
+  <div id="reading-progress"></div>
+
+  <!-- Header -->
+  <header class="sticky top-0 z-40 bg-wf-bg/95 backdrop-blur-md border-b border-wf-border">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-20">
+        <a href="../index.html" class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-full bg-wf-coral text-white flex items-center justify-center shadow-sm">
+            <span class="font-editorial font-bold text-lg leading-none">W</span>
+          </div>
+          <div class="flex items-baseline gap-2">
+            <span class="font-editorial font-bold text-xl tracking-wide text-wf-navy leading-none">Wanderfeel</span>
+            <span class="text-sm font-bold text-wf-coral tracking-wider">漫遇</span>
+          </div>
+        </a>
+        <nav class="hidden md:flex items-center space-x-6 text-sm font-medium text-wf-muted">
+          <a href="../index.html" class="hover:text-wf-coral">首頁</a>
+          <a href="retirement-trial-run.html" class="hover:text-wf-coral">退休規劃</a>
+          <a href="travel-planners-2026.html" class="text-wf-coral font-semibold">深度旅行</a>
+          <a href="women-finance-cashflow.html" class="hover:text-wf-coral">理財自主</a>
+          <a href="hobbies-everyday-wonder.html" class="hover:text-wf-coral">生活嗜好</a>
+          <a href="../about.html" class="hover:text-wf-coral">關於 KK</a>
+        </nav>
+        <a href="../index.html#articles" class="text-xs sm:text-sm font-semibold text-wf-navy hover:text-wf-coral inline-flex items-center gap-1">
+          <i data-lucide="arrow-left" class="w-4 h-4"></i> 所有文章
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-16">
+    <!-- Breadcrumb & Header -->
+    <div class="mb-8">
+      <div class="inline-flex items-center gap-2 text-xs font-bold px-3.5 py-1 rounded-full bg-wf-peach text-wf-coral mb-4">
+        <i data-lucide="compass" class="w-3.5 h-3.5"></i>
+        深度旅行 · 工具實測
+      </div>
+      <h1 class="font-editorial text-3xl sm:text-4xl lg:text-5xl font-bold text-wf-navy leading-tight mb-5">
+        【實測評比】2026 必用 5 大免費行程規劃工具：一個人出發也輕鬆上手
+      </h1>
+      <div class="flex flex-wrap items-center gap-4 text-sm text-wf-muted pb-6 border-b border-wf-border">
+        <span class="flex items-center gap-1.5"><i data-lucide="user" class="w-4 h-4 text-wf-coral"></i> 作者：KK</span>
+        <span>•</span>
+        <span class="flex items-center gap-1.5"><i data-lucide="calendar" class="w-4 h-4 text-wf-gold"></i> 2026 年 12 月 29 日</span>
+        <span>•</span>
+        <span class="flex items-center gap-1.5"><i data-lucide="clock" class="w-4 h-4 text-wf-navy"></i> 閱讀時間 8 分鐘</span>
+      </div>
+    </div>
+
+    <!-- Cover Photo -->
+    <div class="rounded-3xl overflow-hidden border border-wf-border shadow-md mb-10 aspect-[16/9] bg-gradient-to-br from-wf-navy to-wf-coral">
+      <img
+        src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=1400&q=80"
+        onerror="this.style.display='none'"
+        alt="自由行與地圖行程規劃"
+        class="w-full h-full object-cover"
+      />
+    </div>
+
+    <!-- Affiliate Transparency Notice -->
+    <div class="mb-8 rounded-2xl bg-wf-peach/70 border border-wf-border px-5 py-3.5 text-xs text-wf-muted flex items-start gap-2.5">
+      <i data-lucide="info" class="w-4 h-4 text-wf-coral shrink-0 mt-0.5"></i>
+      <p>
+        <strong>透明小提醒：</strong>以下評測皆為 KK 親身試用心得。文末附上的旅遊票券與訂房常用資源，未來可能包含聯盟行銷連結，完全不影響妳的購買價格（詳見 <a href="../disclosure.html" class="underline text-wf-navy">聯盟聲明</a>）。
+      </p>
+    </div>
+
+    <!-- Article Body -->
+    <article class="wf-prose">
+      <blockquote>
+        準備自由行時，妳是不是也曾經開了幾十個瀏覽器分頁、在 Google Maps 存了滿山滿谷的星星，結果出發前一晚還在頭痛景點怎麼排最順路？
+      </blockquote>
+
+      <p>
+        我以前也習慣用 Excel 密密麻麻地排行程，直到有一次一個人去東京，拖著行李站在涉谷地鐵站轉車，手機打開小小的試算表看得眼睛發酸，才下定決心把市面上熱門的免費行程規劃工具全部試用一輪。
+      </p>
+      <p>
+        我花了兩週時間，以「<strong>東京 5 天 4 夜慢旅</strong>」與「<strong>歐洲跨國火車之旅</strong>」兩個真實情境，親自評比了亞洲旅人最常使用的 <strong>5 款免費行程規劃網站與 App</strong>：<strong>Wanderlog、去趣 chicTrip、Funliday、TripIt，以及 Google My Maps</strong>。不管妳是一個人出遊，還是約好三五姊妹同行，這份比較表都能幫妳快速挑出最順手的工具。
+      </p>
+
+      <h2>5 大免費行程規劃工具綜合比較表</h2>
+      <div class="not-prose my-6 overflow-x-auto rounded-2xl border border-wf-border shadow-sm bg-white">
+        <table class="w-full text-left border-collapse min-w-[640px] text-sm">
+          <thead>
+            <tr class="bg-wf-navy text-white">
+              <th class="py-3.5 px-4 font-semibold">工具名稱</th>
+              <th class="py-3.5 px-4 font-semibold">最適合對象</th>
+              <th class="py-3.5 px-4 font-semibold">地圖整合度</th>
+              <th class="py-3.5 px-4 font-semibold">離線支援</th>
+              <th class="py-3.5 px-4 font-semibold">介面語言</th>
+              <th class="py-3.5 px-4 font-semibold text-center">KK 推薦度</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-wf-border text-wf-ink">
+            <tr class="hover:bg-wf-peach/40">
+              <td class="py-3.5 px-4 font-bold text-wf-navy">Wanderlog</td>
+              <td class="py-3.5 px-4">歐美長途旅行、重視地圖視覺</td>
+              <td class="py-3.5 px-4">★★★★★ 即時路線</td>
+              <td class="py-3.5 px-4 text-amber-700 font-medium">付費版限定</td>
+              <td class="py-3.5 px-4">英文為主（易上手）</td>
+              <td class="py-3.5 px-4 text-center font-bold text-wf-coral">9.5 / 10</td>
+            </tr>
+            <tr class="bg-wf-bg hover:bg-wf-peach/40">
+              <td class="py-3.5 px-4 font-bold text-wf-navy">去趣 chicTrip</td>
+              <td class="py-3.5 px-4">日本/台灣旅遊、閨蜜協作</td>
+              <td class="py-3.5 px-4">★★★★★ 一鍵導航</td>
+              <td class="py-3.5 px-4 text-emerald-700 font-medium">部分支援</td>
+              <td class="py-3.5 px-4">繁體中文（極佳）</td>
+              <td class="py-3.5 px-4 text-center font-bold text-wf-coral">9.2 / 10</td>
+            </tr>
+            <tr class="hover:bg-wf-peach/40">
+              <td class="py-3.5 px-4 font-bold text-wf-navy">Funliday</td>
+              <td class="py-3.5 px-4">港台日韓自由行、重視離線</td>
+              <td class="py-3.5 px-4">★★★★ 自動算交通</td>
+              <td class="py-3.5 px-4 text-emerald-700 font-medium">免費完整離線</td>
+              <td class="py-3.5 px-4">繁體中文（極佳）</td>
+              <td class="py-3.5 px-4 text-center font-bold text-wf-coral">9.0 / 10</td>
+            </tr>
+            <tr class="bg-wf-bg hover:bg-wf-peach/40">
+              <td class="py-3.5 px-4 font-bold text-wf-navy">Google My Maps</td>
+              <td class="py-3.5 px-4">先看地理位置再訂飯店</td>
+              <td class="py-3.5 px-4">★★★★★ 原生整合</td>
+              <td class="py-3.5 px-4 text-amber-700 font-medium">需另存離線地圖</td>
+              <td class="py-3.5 px-4">繁體中文</td>
+              <td class="py-3.5 px-4 text-center font-bold text-wf-coral">8.5 / 10</td>
+            </tr>
+            <tr class="hover:bg-wf-peach/40">
+              <td class="py-3.5 px-4 font-bold text-wf-navy">TripIt</td>
+              <td class="py-3.5 px-4">多段轉機、長途火車旅人</td>
+              <td class="py-3.5 px-4">★★★ 基礎定位</td>
+              <td class="py-3.5 px-4 text-emerald-700 font-medium">支援離線查看</td>
+              <td class="py-3.5 px-4">英文</td>
+              <td class="py-3.5 px-4 text-center font-bold text-wf-coral">8.2 / 10</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>KK 各工具親身實測心得</h2>
+
+      <h3>1. Wanderlog — 介面最流暢的全能型行程規劃工具</h3>
+      <p>
+        如果妳喜歡在電腦大螢幕上「左邊排時間表、右邊直接看地圖路線」，Wanderlog 是目前體驗最直覺的工具。網頁版與手機 App 同步速度很快，還可以把機票與飯店確認信轉寄到專屬信箱自動匯入，而且免費版就內建姊妹分帳功能，多人同行時特別省事。
+      </p>
+      <ul>
+        <li><strong>我喜歡的地方：</strong>拖曳順序就會即時更新路線；支援把喜歡的美食部落格網址匯入變成景點清單。</li>
+        <li><strong>小提醒：</strong>操作介面為英文（但搜尋中文地名完全沒問題）；離線查看需要升級付費 Pro 版。</li>
+      </ul>
+
+      <h3>2. 去趣 chicTrip — 規劃日本與台灣慢旅最清爽的中文 App</h3>
+      <p>
+        如果妳主要去日本或台灣旅行，想要全繁體中文、畫面乾淨又零廣告干擾，「去趣 chicTrip」會讓妳一用就愛上。它可以直接參考達人排好的順路行程一鍵複製修改，還能匯出排版精美的 PDF 旅遊手冊，想印出來放隨身袋慢慢翻也很舒服。
+      </p>
+      <ul>
+        <li><strong>我喜歡的地方：</strong>字體清晰好讀、交通時間估算準確、多人即時編輯非常順暢。</li>
+        <li><strong>小提醒：</strong>歐美或冷門城市的景點資料不如 Google 齊全，且主要以手機 App 編輯為主。</li>
+      </ul>
+
+      <h3>3. Funliday — 最讓人安心的「免費離線」經典選擇</h3>
+      <p>
+        一個人出門在外，最怕遇到地鐵站沒訊號、或在郊區突然斷網。Funliday 最大的優勢就是<strong>免費支援離線瀏覽整個行程</strong>，就算沒有網路也能查看地址、交通筆記與停留時間，對初次獨旅的朋友特別友善。
+      </p>
+      <ul>
+        <li><strong>我喜歡的地方：</strong>免費離線查行程超安心，自動計算步行、大眾運輸與開車時間。</li>
+        <li><strong>小提醒：</strong>App 內偶爾會出現票券推薦版位，畫面比去趣稍微緊湊一點。</li>
+      </ul>
+
+      <h3>4. Google My Maps — 決定「住哪一區」的視覺神器</h3>
+      <p>
+        我每次開始規劃一個陌生城市，第一步其實都是打開 Google My Maps。把想去的美術館標成藍色、想吃的咖啡廳標成紅色、必逛市集標成黃色，一眼就能看出哪個地鐵站最靠近我的興趣點，訂飯店時就不會選到交通不便的位置。
+      </p>
+
+      <h3>5. TripIt — 多段轉機與長途火車的確認信管家</h3>
+      <p>
+        長途歐洲或多國旅行時，機票、火車、住宿與接送確認信分散在信箱裡很容易找半天。只要把所有確認信轉寄給 TripIt，它就會自動整理成一條清楚的時間軸，連訂位代號都能離線查看。
+      </p>
+
+      <h2>KK 的快速選擇建議</h2>
+      <div class="not-prose my-6 rounded-2xl bg-wf-navy text-white p-6 sm:p-8 shadow-lg">
+        <ul class="space-y-3 text-sm sm:text-base leading-relaxed">
+          <li class="flex items-start gap-2.5"><span class="text-wf-gold font-bold">01</span><span><strong>飛日本、台灣或亞洲短途慢旅：</strong>首選 <strong>去趣 chicTrip</strong>，字大清爽又能匯出精美旅遊手冊。</span></li>
+          <li class="flex items-start gap-2.5"><span class="text-wf-gold font-bold">02</span><span><strong>歐美長途、自駕或與姊妹分帳：</strong>首選 <strong>Wanderlog</strong>，電腦版地圖拖曳排行程最順手。</span></li>
+          <li class="flex items-start gap-2.5"><span class="text-wf-gold font-bold">03</span><span><strong>第一次獨旅、擔心網路不穩：</strong>選擇 <strong>Funliday</strong>，免費離線功能最能給妳安全感。</span></li>
+        </ul>
+      </div>
+
+      <!-- Affiliate-Ready Recommended Tools Box -->
+      <section id="recommended-tools" class="not-prose mt-12 pt-8 border-t border-wf-border">
+        <div class="flex items-center justify-between flex-wrap gap-2 mb-5">
+          <h2 class="font-editorial text-2xl font-bold text-wf-navy">KK 排完行程後常用的預訂工具</h2>
+          <span class="text-xs px-3 py-1 rounded-full bg-wf-peach text-wf-coral font-semibold">實用資源 · 聯盟連結預留位</span>
+        </div>
+        <div class="grid sm:grid-cols-2 gap-4">
+          <div class="affiliate-card rounded-2xl p-5 flex flex-col justify-between">
+            <div>
+              <h3 class="font-bold text-wf-navy text-base mb-1.5">機場快線、鐵路票券與小團一日遊</h3>
+              <p class="text-xs text-wf-muted leading-relaxed mb-4">
+                適合獨旅不想自己研究複雜轉車的郊區景點，直接電子憑證入場最省心。（日後可替換為 Klook / KKday 專屬聯盟連結）
+              </p>
+            </div>
+            <!-- AFFILIATE SLOT: Replace href with your Klook or KKday affiliate link -->
+            <a href="https://www.klook.com/" target="_blank" rel="sponsored noopener noreferrer" class="affiliate-btn inline-flex items-center justify-center gap-1.5 text-xs font-semibold px-4 py-2.5 rounded-full">
+              前往 Klook 查詢體驗票券 <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+            </a>
+          </div>
+
+          <div class="affiliate-card rounded-2xl p-5 flex flex-col justify-between">
+            <div>
+              <h3 class="font-bold text-wf-navy text-base mb-1.5">安心選房：24 小時櫃台與免費取消住宿</h3>
+              <p class="text-xs text-wf-muted leading-relaxed mb-4">
+                熟齡自由行最重要的是住得舒服又安全，善用篩選器鎖定評分 8.5 以上、靠近地鐵站的飯店。（日後可替換為 Agoda / Booking.com 聯盟連結）
+              </p>
+            </div>
+            <!-- AFFILIATE SLOT: Replace href with your Agoda or Booking.com affiliate link -->
+            <a href="https://www.booking.com/" target="_blank" rel="sponsored noopener noreferrer" class="affiliate-btn inline-flex items-center justify-center gap-1.5 text-xs font-semibold px-4 py-2.5 rounded-full">
+              前往 Booking.com 篩選飯店 <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+            </a>
+          </div>
+        </div>
+      </section>
+    </article>
+
+    <!-- Author Sign-off & Next Read -->
+    <div class="mt-14 pt-8 border-t border-wf-border flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
+      <div class="flex items-center gap-4">
+        <div class="w-14 h-14 rounded-full bg-wf-coral text-white flex items-center justify-center font-editorial font-bold text-lg shrink-0">KK</div>
+        <div>
+          <div class="font-bold text-wf-navy">KK · Wanderfeel 漫遇創辦人</div>
+          <p class="text-xs text-wf-muted mt-0.5">像鄰居朋友一樣，陪妳在退休、旅行、理財與嗜好裡遇見美好與驚喜。</p>
+        </div>
+      </div>
+      <a href="retirement-trial-run.html" class="inline-flex items-center gap-2 text-sm font-bold text-wf-coral hover:text-wf-navy transition-colors">
+        下一篇：退休前 3 年試跑清單 <i data-lucide="arrow-right" class="w-4 h-4"></i>
+      </a>
+    </div>
+  </main>
+
+  <footer class="bg-wf-peach/60 border-t border-wf-border text-wf-muted py-8 mt-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-3 text-xs">
+      <p>© 2026 Wanderfeel 漫遇 by KK. All rights reserved.</p>
+      <div class="flex items-center gap-5">
+        <a href="../index.html" class="hover:text-wf-coral">首頁</a>
+        <a href="../about.html" class="hover:text-wf-coral">關於 KK</a>
+        <a href="../disclosure.html" class="hover:text-wf-coral">聯盟聲明與免責條款</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/site.js"></script>
+</body>
+</html>

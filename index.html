@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wanderfeel 漫遇｜退休規劃、深度旅行、理財自主與生活嗜好</title>
+  <meta name="description" content="寫給亞洲女性的退休生活、深度旅行、理財自主與生活嗜好手記。跟著 KK 在日常與遠方裡，遇見美好與驚喜。" />
+  <meta property="og:title" content="Wanderfeel 漫遇｜遇見美好與驚喜的自在生活" />
+  <meta property="og:description" content="退休規劃、深度旅行、理財自主與生活嗜好——KK 寫給亞洲女性的真心分享。" />
+  <meta property="og:type" content="website" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            wf: {
+              bg: '#FFFDF9',
+              peach: '#FFF2E6',
+              border: '#F0DFCE',
+              coral: '#D46A5E',
+              coralDark: '#BC5549',
+              gold: '#D99B4E',
+              navy: '#1E3A4C',
+              navyLight: '#2B5068',
+              ink: '#1C2833',
+              muted: '#5D6D7E'
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;600;700&family=Noto+Serif+TC:wght@600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet" />
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body class="bg-wf-bg text-wf-ink selection:bg-wf-coral selection:text-white">
+
+  <!-- Language Coming Soon Toast -->
+  <div id="lang-toast" class="hidden fixed bottom-5 right-5 z-50 bg-wf-navy text-white text-sm px-5 py-3 rounded-2xl shadow-xl border border-white/15">
+    English edition (<code class="text-wf-gold">/en/</code>) is coming soon!
+  </div>
+
+  <!-- Navigation Bar -->
+  <header class="sticky top-0 z-40 bg-wf-bg/95 backdrop-blur-md border-b border-wf-border">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-20">
+        <!-- Brand Lockup -->
+        <a href="index.html" class="flex items-center gap-3 group">
+          <div class="w-10 h-10 rounded-full bg-wf-coral text-white flex items-center justify-center shadow-sm group-hover:bg-wf-navy transition-colors">
+            <span class="font-editorial font-bold text-lg leading-none">W</span>
+          </div>
+          <div class="flex flex-col">
+            <div class="flex items-baseline gap-2">
+              <span class="font-editorial font-bold text-xl tracking-wide text-wf-navy leading-none">Wanderfeel</span>
+              <span class="text-sm font-bold text-wf-coral tracking-wider">漫遇</span>
+            </div>
+            <span class="text-[11px] text-wf-muted tracking-wide mt-0.5">在日常與遠方，遇見美好與驚喜</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden lg:flex items-center space-x-7 text-sm font-medium text-wf-muted" aria-label="主導覽">
+          <a href="#pillars" class="hover:text-wf-coral transition-colors">四大主題</a>
+          <a href="index.html?pillar=retirement#articles" class="hover:text-wf-coral transition-colors">退休規劃</a>
+          <a href="index.html?pillar=travel#articles" class="hover:text-wf-coral transition-colors">深度旅行</a>
+          <a href="index.html?pillar=finance#articles" class="hover:text-wf-coral transition-colors">理財自主</a>
+          <a href="index.html?pillar=hobbies#articles" class="hover:text-wf-coral transition-colors">生活嗜好</a>
+          <a href="about.html" class="hover:text-wf-coral transition-colors">關於 KK</a>
+        </nav>
+
+        <!-- Actions -->
+        <div class="flex items-center gap-3">
+          <button type="button" data-lang-coming-soon class="hidden sm:inline-flex items-center gap-1 text-xs font-semibold px-3 py-1.5 rounded-full border border-wf-border text-wf-muted hover:border-wf-coral hover:text-wf-coral transition-colors" title="English edition coming soon">
+            <i data-lucide="globe" class="w-3.5 h-3.5"></i>
+            EN
+          </button>
+          <a href="#newsletter" class="hidden sm:inline-flex items-center gap-1.5 bg-wf-navy hover:bg-wf-navyLight text-white text-sm font-medium px-5 py-2.5 rounded-full transition-all shadow-sm">
+            訂閱電子報
+            <i data-lucide="mail" class="w-4 h-4"></i>
+          </a>
+          <button id="mobile-menu-btn" type="button" class="lg:hidden p-2 rounded-xl text-wf-navy hover:bg-wf-peach transition-colors" aria-label="開啟選單" aria-expanded="false">
+            <i data-lucide="menu" class="w-6 h-6"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-wf-bg border-t border-wf-border px-4 pt-3 pb-6 space-y-1.5 shadow-lg">
+      <a href="index.html?pillar=retirement#articles" class="block px-3.5 py-2.5 rounded-xl text-base font-medium text-wf-navy hover:bg-wf-peach">退休規劃</a>
+      <a href="index.html?pillar=travel#articles" class="block px-3.5 py-2.5 rounded-xl text-base font-medium text-wf-navy hover:bg-wf-peach">深度旅行</a>
+      <a href="index.html?pillar=finance#articles" class="block px-3.5 py-2.5 rounded-xl text-base font-medium text-wf-navy hover:bg-wf-peach">理財自主</a>
+      <a href="index.html?pillar=hobbies#articles" class="block px-3.5 py-2.5 rounded-xl text-base font-medium text-wf-navy hover:bg-wf-peach">生活嗜好</a>
+      <a href="about.html" class="block px-3.5 py-2.5 rounded-xl text-base font-medium text-wf-navy hover:bg-wf-peach">關於 KK</a>
+      <a href="disclosure.html" class="block px-3.5 py-2.5 rounded-xl text-sm font-medium text-wf-muted hover:bg-wf-peach">聯盟聲明與免責條款</a>
+      <div class="pt-2 flex items-center gap-2">
+        <a href="#newsletter" class="flex-1 text-center bg-wf-coral text-white text-sm font-semibold py-2.5 rounded-full">免費訂閱電子報</a>
+        <button type="button" data-lang-coming-soon class="px-4 py-2.5 rounded-full border border-wf-border text-xs font-semibold text-wf-muted">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="relative pt-8 pb-14 lg:pt-12 lg:pb-20 overflow-hidden">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+          <!-- Left Copy -->
+          <div class="lg:col-span-6 space-y-6">
+            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-wf-peach border border-wf-border text-xs font-semibold text-wf-coral tracking-wider">
+              <span class="w-2 h-2 rounded-full bg-wf-gold"></span>
+              美好與驚喜 · 寫給自在生活的妳
+            </div>
+            <h1 class="font-editorial text-4xl sm:text-5xl lg:text-[54px] font-bold text-wf-navy leading-[1.18] tracking-tight">
+              退休不是句號，<br>
+              而是遇見<span class="text-wf-coral">美好與驚喜</span>的新起點。
+            </h1>
+            <p class="text-base sm:text-lg text-wf-muted leading-relaxed">
+              嗨，我是 <strong>KK</strong>。這裡像一間街角陽光剛好的咖啡館，記錄我與同路姊妹們在<strong>退休規劃、深度旅行、理財自主與生活嗜好</strong>裡的真實心得——不講大道理，只分享讓日子越過越輕盈的實用筆記。
+            </p>
+            <div class="flex flex-wrap items-center gap-3.5 pt-2">
+              <a href="#articles" class="inline-flex items-center gap-2 bg-wf-coral hover:bg-wf-coralDark text-white font-semibold px-7 py-3.5 rounded-full shadow-md hover:shadow-lg transition-all">
+                探索最新文章
+                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+              </a>
+              <a href="about.html" class="inline-flex items-center gap-2 bg-white hover:bg-wf-peach border border-wf-border text-wf-navy font-semibold px-6 py-3.5 rounded-full transition-colors">
+                認識鄰居朋友 KK
+              </a>
+            </div>
+            <!-- Quick Trust Strip -->
+            <div class="pt-4 flex flex-wrap items-center gap-x-6 gap-y-2 text-xs text-wf-muted border-t border-wf-border/80">
+              <span class="flex items-center gap-1.5"><i data-lucide="sparkles" class="w-4 h-4 text-wf-gold"></i> 4 大生活專欄</span>
+              <span class="flex items-center gap-1.5"><i data-lucide="compass" class="w-4 h-4 text-wf-coral"></i> 親身實測與誠實分享</span>
+              <span class="flex items-center gap-1.5"><i data-lucide="heart" class="w-4 h-4 text-wf-navy"></i> 專為亞洲女性設計</span>
+            </div>
+          </div>
+
+          <!-- Right Visual Collage -->
+          <div class="lg:col-span-6 relative">
+            <div class="relative rounded-3xl overflow-hidden shadow-2xl border border-wf-border aspect-[4/3]">
+              <img
+                src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1400&q=80"
+                onerror="this.style.display='none'"
+                alt=" sunlit ocean coast and travel inspiration"
+                class="w-full h-full object-cover"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-wf-navy/75 via-wf-navy/20 to-transparent"></div>
+
+              <!-- Featured Story Overlay Pill -->
+              <a href="articles/travel-planners-2026.html" class="absolute bottom-5 left-5 right-5 sm:right-auto sm:max-w-md bg-white/95 backdrop-blur-md rounded-2xl p-4 shadow-xl border border-wf-border group hover:bg-white transition-colors">
+                <div class="flex items-center justify-between gap-2 mb-1.5">
+                  <span class="text-[11px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-wf-peach text-wf-coral">本期主打 · 深度旅行</span>
+                  <span class="text-xs text-wf-muted">閱讀 8 分鐘</span>
+                </div>
+                <p class="font-editorial font-bold text-base text-wf-navy group-hover:text-wf-coral transition-colors leading-snug">
+                  2026 必用 5 大免費行程規劃工具：一個人出發也輕鬆上手
+                </p>
+              </a>
+            </div>
+
+            <!-- Decorative Warm Glow -->
+            <div class="hidden sm:block -z-10 absolute -bottom-5 -right-5 w-40 h-40 rounded-3xl bg-wf-peach border border-wf-border"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4 Core Pillars Overview -->
+    <section id="pillars" class="py-12 lg:py-16 bg-wf-peach/55 border-y border-wf-border">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+          <div>
+            <span class="text-xs font-bold tracking-[0.18em] uppercase text-wf-coral">Four Pillars</span>
+            <h2 class="font-editorial text-2xl sm:text-3xl font-bold text-wf-navy mt-1">在這裡，我們聊這四件讓人期待的事</h2>
+          </div>
+          <p class="text-sm text-wf-muted max-w-md">點選任何一個主題，立即篩選對應的專欄文章與實用清單。</p>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          <!-- Pillar 1: Retirement -->
+          <a href="#articles" onclick="document.querySelector('[data-filter=retirement]')?.click()" class="wf-card bg-white rounded-2xl p-6 border border-wf-border flex flex-col">
+            <div class="w-11 h-11 rounded-2xl bg-wf-peach text-wf-coral flex items-center justify-center mb-4">
+              <i data-lucide="sun" class="w-5 h-5"></i>
+            </div>
+            <h3 class="font-editorial text-xl font-bold text-wf-navy mb-2">退休規劃</h3>
+            <p class="text-sm text-wf-muted leading-relaxed flex-grow">
+              從職涯退場前的心態準備、生活節奏重整，到打造讓自己每天都期待醒來的日程。
+            </p>
+            <span class="mt-4 inline-flex items-center gap-1 text-xs font-bold text-wf-coral">看退休筆記 <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i></span>
+          </a>
+
+          <!-- Pillar 2: Travel -->
+          <a href="#articles" onclick="document.querySelector('[data-filter=travel]')?.click()" class="wf-card bg-white rounded-2xl p-6 border border-wf-border flex flex-col">
+            <div class="w-11 h-11 rounded-2xl bg-[#EAF2F6] text-wf-navy flex items-center justify-center mb-4">
+              <i data-lucide="compass" class="w-5 h-5"></i>
+            </div>
+            <h3 class="font-editorial text-xl font-bold text-wf-navy mb-2">深度旅行</h3>
+            <p class="text-sm text-wf-muted leading-relaxed flex-grow">
+              亞洲與世界各地的獨旅與閨蜜行程、不趕路的慢旅動線，以及親測好用的行程與訂房工具。
+            </p>
+            <span class="mt-4 inline-flex items-center gap-1 text-xs font-bold text-wf-navy">看旅行實測 <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i></span>
+          </a>
+
+          <!-- Pillar 3: Finance -->
+          <a href="#articles" onclick="document.querySelector('[data-filter=finance]')?.click()" class="wf-card bg-white rounded-2xl p-6 border border-wf-border flex flex-col">
+            <div class="w-11 h-11 rounded-2xl bg-[#FDF5E6] text-wf-gold flex items-center justify-center mb-4">
+              <i data-lucide="wallet" class="w-5 h-5"></i>
+            </div>
+            <h3 class="font-editorial text-xl font-bold text-wf-navy mb-2">理財自主</h3>
+            <p class="text-sm text-wf-muted leading-relaxed flex-grow">
+              安心現金流架構、旅行基金配置與穩健收息觀念，讓財務底氣撐起妳想走的路。
+            </p>
+            <span class="mt-4 inline-flex items-center gap-1 text-xs font-bold text-[#B87D2E]">看理財筆記 <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i></span>
+          </a>
+
+          <!-- Pillar 4: Hobbies -->
+          <a href="#articles" onclick="document.querySelector('[data-filter=hobbies]')?.click()" class="wf-card bg-white rounded-2xl p-6 border border-wf-border flex flex-col">
+            <div class="w-11 h-11 rounded-2xl bg-[#FDEEEB] text-wf-coralDark flex items-center justify-center mb-4">
+              <i data-lucide="palette" class="w-5 h-5"></i>
+            </div>
+            <h3 class="font-editorial text-xl font-bold text-wf-navy mb-2">生活嗜好</h3>
+            <p class="text-sm text-wf-muted leading-relaxed flex-grow">
+              手沖咖啡、手機攝影、閱讀、園藝與手作——重拾好奇心，把尋常日子過出小驚喜。
+            </p>
+            <span class="mt-4 inline-flex items-center gap-1 text-xs font-bold text-wf-coral">看嗜好靈感 <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Filterable Articles Section -->
+    <section id="articles" class="py-16 lg:py-22 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+        <div>
+          <span class="text-xs font-bold tracking-[0.18em] uppercase text-wf-coral">Latest Stories</span>
+          <h2 class="font-editorial text-3xl sm:text-4xl font-bold text-wf-navy mt-1">KK 的最新專欄文章</h2>
+        </div>
+
+        <!-- Category Filter Buttons -->
+        <div class="flex flex-wrap gap-2" role="group" aria-label="篩選文章分類">
+          <button type="button" data-filter="all" class="pillar-filter-btn is-active px-4 py-2 rounded-full text-xs sm:text-sm font-semibold border border-wf-border text-wf-navy bg-white cursor-pointer" aria-pressed="true">全部文章 (4)</button>
+          <button type="button" data-filter="retirement" class="pillar-filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold border border-wf-border text-wf-muted bg-white hover:border-wf-coral cursor-pointer" aria-pressed="false">退休規劃</button>
+          <button type="button" data-filter="travel" class="pillar-filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold border border-wf-border text-wf-muted bg-white hover:border-wf-coral cursor-pointer" aria-pressed="false">深度旅行</button>
+          <button type="button" data-filter="finance" class="pillar-filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold border border-wf-border text-wf-muted bg-white hover:border-wf-coral cursor-pointer" aria-pressed="false">理財自主</button>
+          <button type="button" data-filter="hobbies" class="pillar-filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold border border-wf-border text-wf-muted bg-white hover:border-wf-coral cursor-pointer" aria-pressed="false">生活嗜好</button>
+        </div>
+      </div>
+
+      <!-- 4 Starter Full Articles Grid -->
+      <div class="grid md:grid-cols-2 gap-8">
+
+        <!-- Article 1: Travel -->
+        <article data-pillar-card="travel" class="wf-card bg-white rounded-3xl overflow-hidden border border-wf-border flex flex-col">
+          <a href="articles/travel-planners-2026.html" class="block relative h-60 overflow-hidden bg-gradient-to-br from-wf-navy to-wf-coral">
+            <img
+              src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=1000&q=80"
+              onerror="this.style.display='none'"
+              alt="旅行地圖與行程規劃"
+              class="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
+            />
+            <span class="absolute top-4 left-4 bg-white/95 text-wf-navy text-xs font-bold px-3.5 py-1 rounded-full shadow-sm">深度旅行 · 工具實測</span>
+          </a>
+          <div class="p-7 flex flex-col flex-grow">
+            <div class="text-xs text-wf-muted mb-2.5 flex items-center gap-2">
+              <span>KK 撰文</span> • <span>2026.12.29</span> • <span>閱讀 8 分鐘</span>
+            </div>
+            <h3 class="font-editorial text-2xl font-bold text-wf-navy mb-3 leading-snug">
+              <a href="articles/travel-planners-2026.html" class="hover:text-wf-coral transition-colors">
+                【實測評比】2026 必用 5 大免費行程規劃工具：一個人出發也輕鬆上手
+              </a>
+            </h3>
+            <p class="text-sm text-wf-muted leading-relaxed mb-6 flex-grow">
+              每次規劃自由行，總是在無數瀏覽器分頁和 Google Maps 星號之間打轉嗎？我實際用東京與歐洲兩趟旅程測試了 5 款最受歡迎的免費排行程工具，一次整理優缺點與挑選建議。
+            </p>
+            <div class="pt-4 border-t border-wf-border/70 flex items-center justify-between">
+              <a href="articles/travel-planners-2026.html" class="inline-flex items-center gap-1.5 text-sm font-bold text-wf-coral hover:text-wf-navy transition-colors">
+                閱讀完整實測 <i data-lucide="arrow-right" class="w-4 h-4"></i>
+              </a>
+              <span class="text-xs text-wf-muted bg-wf-peach px-2.5 py-1 rounded-full">含工具比較表</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Article 2: Retirement -->
+        <article data-pillar-card="retirement" class="wf-card bg-white rounded-3xl overflow-hidden border border-wf-border flex flex-col">
+          <a href="articles/retirement-trial-run.html" class="block relative h-60 overflow-hidden bg-gradient-to-br from-wf-coral to-wf-gold">
+            <img
+              src="https://images.unsplash.com/photo-1511988617509-a57c8a288659?auto=format&fit=crop&w=1000&q=80"
+              onerror="this.style.display='none'"
+              alt="陽光下的自在晨間時光"
+              class="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
+            />
+            <span class="absolute top-4 left-4 bg-white/95 text-wf-coral text-xs font-bold px-3.5 py-1 rounded-full shadow-sm">退休規劃 · 心態與節奏</span>
+          </a>
+          <div class="p-7 flex flex-col flex-grow">
+            <div class="text-xs text-wf-muted mb-2.5 flex items-center gap-2">
+              <span>KK 撰文</span> • <span>2026.12.26</span> • <span>閱讀 6 分鐘</span>
+            </div>
+            <h3 class="font-editorial text-2xl font-bold text-wf-navy mb-3 leading-snug">
+              <a href="articles/retirement-trial-run.html" class="hover:text-wf-coral transition-colors">
+                退休前 3 年的「自在生活試跑清單」：比存錢更早該練習的 5 件小事
+              </a>
+            </h3>
+            <p class="text-sm text-wf-muted leading-relaxed mb-6 flex-grow">
+              很多人以為退休最難的是數字，其實突然多出來的空白時間才最容易讓人手足無措。分享我為自己設計的「退休試跑法」，幫妳提前試穿理想的生活節奏。
+            </p>
+            <div class="pt-4 border-t border-wf-border/70 flex items-center justify-between">
+              <a href="articles/retirement-trial-run.html" class="inline-flex items-center gap-1.5 text-sm font-bold text-wf-coral hover:text-wf-navy transition-colors">
+                閱讀完整文章 <i data-lucide="arrow-right" class="w-4 h-4"></i>
+              </a>
+              <span class="text-xs text-wf-muted bg-wf-peach px-2.5 py-1 rounded-full">附行動清單</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Article 3: Finance -->
+        <article data-pillar-card="finance" class="wf-card bg-white rounded-3xl overflow-hidden border border-wf-border flex flex-col">
+          <a href="articles/women-finance-cashflow.html" class="block relative h-60 overflow-hidden bg-gradient-to-br from-wf-gold to-wf-navy">
+            <img
+              src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=1000&q=80"
+              onerror="this.style.display='none'"
+              alt="簡約理財筆記本與咖啡"
+              class="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
+            />
+            <span class="absolute top-4 left-4 bg-white/95 text-[#B87D2E] text-xs font-bold px-3.5 py-1 rounded-full shadow-sm">理財自主 · 現金流架構</span>
+          </a>
+          <div class="p-7 flex flex-col flex-grow">
+            <div class="text-xs text-wf-muted mb-2.5 flex items-center gap-2">
+              <span>KK 撰文</span> • <span>2026.12.21</span> • <span>閱讀 7 分鐘</span>
+            </div>
+            <h3 class="font-editorial text-2xl font-bold text-wf-navy mb-3 leading-snug">
+              <a href="articles/women-finance-cashflow.html" class="hover:text-wf-coral transition-colors">
+                不用每天盯盤也能安心去旅行：我給自己的「三桶金」退休現金流筆記
+              </a>
+            </h3>
+            <p class="text-sm text-wf-muted leading-relaxed mb-6 flex-grow">
+              退休理財最怕的不是賺得不夠快，而是市場波動時睡不著覺。整理一套簡單好懂的三層資金分配法，把生活費、旅行基金與長期增長清楚分開，花錢時更有底氣。
+            </p>
+            <div class="pt-4 border-t border-wf-border/70 flex items-center justify-between">
+              <a href="articles/women-finance-cashflow.html" class="inline-flex items-center gap-1.5 text-sm font-bold text-wf-coral hover:text-wf-navy transition-colors">
+                閱讀完整文章 <i data-lucide="arrow-right" class="w-4 h-4"></i>
+              </a>
+              <span class="text-xs text-wf-muted bg-wf-peach px-2.5 py-1 rounded-full">三桶金圖解</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Article 4: Hobbies -->
+        <article data-pillar-card="hobbies" class="wf-card bg-white rounded-3xl overflow-hidden border border-wf-border flex flex-col">
+          <a href="articles/hobbies-everyday-wonder.html" class="block relative h-60 overflow-hidden bg-gradient-to-br from-wf-coralDark to-wf-gold">
+            <img
+              src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1000&q=80"
+              onerror="this.style.display='none'"
+              alt="手沖咖啡與質感生活嗜好"
+              class="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
+            />
+            <span class="absolute top-4 left-4 bg-white/95 text-wf-coralDark text-xs font-bold px-3.5 py-1 rounded-full shadow-sm">生活嗜好 · 日常驚喜</span>
+          </a>
+          <div class="p-7 flex flex-col flex-grow">
+            <div class="text-xs text-wf-muted mb-2.5 flex items-center gap-2">
+              <span>KK 撰文</span> • <span>2026.12.15</span> • <span>閱讀 5 分鐘</span>
+            </div>
+            <h3 class="font-editorial text-2xl font-bold text-wf-navy mb-3 leading-snug">
+              <a href="articles/hobbies-everyday-wonder.html" class="hover:text-wf-coral transition-colors">
+                50 歲後重新當一次初學者：從手沖咖啡到手機攝影，把日常過成一場小旅行
+              </a>
+            </h3>
+            <p class="text-sm text-wf-muted leading-relaxed mb-6 flex-grow">
+              長大以後，我們太習慣只做「擅長」或「有用」的事。其實沒有門檻、純粹為了開心而學的新興趣，才是保持眼神發亮最簡單的方法。看看我的 4 個零壓力入門清單！
+            </p>
+            <div class="pt-4 border-t border-wf-border/70 flex items-center justify-between">
+              <a href="articles/hobbies-everyday-wonder.html" class="inline-flex items-center gap-1.5 text-sm font-bold text-wf-coral hover:text-wf-navy transition-colors">
+                閱讀完整文章 <i data-lucide="arrow-right" class="w-4 h-4"></i>
+              </a>
+              <span class="text-xs text-wf-muted bg-wf-peach px-2.5 py-1 rounded-full">新手友善裝備</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- KK's Affiliate-Ready Curated Picks Shelf -->
+    <section id="picks" class="py-16 bg-white border-y border-wf-border">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+          <div>
+            <span class="text-xs font-bold tracking-[0.18em] uppercase text-wf-gold">KK's Curated Picks</span>
+            <h2 class="font-editorial text-3xl font-bold text-wf-navy mt-1">KK 的常用工具與私房好物架</h2>
+          </div>
+          <p class="text-xs text-wf-muted max-w-sm">
+            只放我真正用過、喜歡並覺得省心的旅行工具與生活選物。未來部分連結可能包含聯盟推薦回饋，詳見 <a href="disclosure.html" class="underline text-wf-coral hover:text-wf-navy">聯盟聲明</a>。
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-6">
+          <!-- Pick 1: Travel Booking / Experiences -->
+          <div class="affiliate-card rounded-2xl p-6 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span class="text-xs font-bold px-2.5 py-1 rounded-full bg-wf-peach text-wf-coral">旅行預訂</span>
+                <i data-lucide="ticket" class="w-5 h-5 text-wf-navy"></i>
+              </div>
+              <h3 class="font-editorial text-xl font-bold text-wf-navy mb-2">亞洲一日遊與交通票券</h3>
+              <p class="text-sm text-wf-muted leading-relaxed mb-5">
+                一個人去日本、台灣或東南亞旅行時，我習慣提前訂好機場快線與小團一日遊，省去現場買票與轉車的麻煩。
+              </p>
+            </div>
+            <!-- AFFILIATE SLOT: Replace href="#" with your Klook / KKday affiliate URL later -->
+            <a href="articles/travel-planners-2026.html#recommended-tools" rel="sponsored noopener noreferrer" class="affiliate-btn inline-flex items-center justify-center gap-2 text-sm font-semibold px-5 py-2.5 rounded-full w-full">
+              查看旅行工具推薦
+              <i data-lucide="external-link" class="w-4 h-4"></i>
+            </a>
+          </div>
+
+          <!-- Pick 2: Accommodation & Slow Stays -->
+          <div class="affiliate-card rounded-2xl p-6 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span class="text-xs font-bold px-2.5 py-1 rounded-full bg-[#EAF2F6] text-wf-navy">安心住宿</span>
+                <i data-lucide="hotel" class="w-5 h-5 text-wf-navy"></i>
+              </div>
+              <h3 class="font-editorial text-xl font-bold text-wf-navy mb-2">熟齡獨旅選房 3 個小標準</h3>
+              <p class="text-sm text-wf-muted leading-relaxed mb-5">
+                地鐵步行 5 分鐘內、24 小時櫃台、免費取消彈性——把住宿選對了，整趟旅程就輕鬆了一半。
+              </p>
+            </div>
+            <!-- AFFILIATE SLOT: Replace href with your Agoda / Booking.com affiliate URL later -->
+            <a href="articles/travel-planners-2026.html#recommended-tools" rel="sponsored noopener noreferrer" class="affiliate-btn inline-flex items-center justify-center gap-2 text-sm font-semibold px-5 py-2.5 rounded-full w-full">
+              查看選房清單與平台
+              <i data-lucide="external-link" class="w-4 h-4"></i>
+            </a>
+          </div>
+
+          <!-- Pick 3: Books & Hobby Starter Kit -->
+          <div class="affiliate-card rounded-2xl p-6 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span class="text-xs font-bold px-2.5 py-1 rounded-full bg-[#FDF5E6] text-[#B87D2E]">閱讀與嗜好</span>
+                <i data-lucide="coffee" class="w-5 h-5 text-wf-navy"></i>
+              </div>
+              <h3 class="font-editorial text-xl font-bold text-wf-navy mb-2">新手手沖咖啡與理財好書</h3>
+              <p class="text-sm text-wf-muted leading-relaxed mb-5">
+                不用一次買齊昂貴器材！這裡整理了我自己從零開始入手的極簡手沖組與讀過最安心的退休理財書單。
+              </p>
+            </div>
+            <!-- AFFILIATE SLOT: Replace href with your Amazon / Books.com.tw affiliate URL later -->
+            <a href="articles/hobbies-everyday-wonder.html#hobby-picks" rel="sponsored noopener noreferrer" class="affiliate-btn inline-flex items-center justify-center gap-2 text-sm font-semibold px-5 py-2.5 rounded-full w-full">
+              看 KK 的入門清單
+              <i data-lucide="external-link" class="w-4 h-4"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Founder Coffee Chat Intro + Newsletter -->
+    <section id="newsletter" class="py-16 lg:py-22 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="rounded-3xl bg-wf-navy text-white p-8 sm:p-12 lg:p-14 shadow-2xl relative overflow-hidden">
+        <!-- Subtle Warm Accents -->
+        <div class="absolute -top-24 -right-24 w-72 h-72 rounded-full bg-wf-coral/20 blur-2xl pointer-events-none"></div>
+        <div class="absolute -bottom-24 -left-24 w-72 h-72 rounded-full bg-wf-gold/15 blur-2xl pointer-events-none"></div>
+
+        <div class="relative z-10 grid lg:grid-cols-12 gap-10 items-center">
+          <div class="lg:col-span-7 space-y-4">
+            <span class="inline-flex items-center gap-2 text-xs font-bold tracking-wider uppercase text-wf-gold">
+              <i data-lucide="sparkles" class="w-4 h-4"></i>
+              Wanderfeel 漫遇同行信
+            </span>
+            <h2 class="font-editorial text-3xl sm:text-4xl font-bold leading-snug">
+              像和老鄰居喝杯咖啡，每月收一封有溫度的漫遇來信
+            </h2>
+            <p class="text-sm sm:text-base text-slate-200 leading-relaxed max-w-xl">
+              我是 KK。我不塞滿推銷信，只在有真心想分享的新路線、好用旅行工具、理財心得或生活小驚喜時寫信給妳。未來也會優先邀請訂閱讀者參加亞洲姊妹小聚。
+            </p>
+          </div>
+
+          <div class="lg:col-span-5">
+            <div class="bg-white/10 backdrop-blur-md border border-white/15 rounded-2xl p-6">
+              <form data-newsletter-form class="space-y-3">
+                <label for="home-email" class="block text-xs font-medium text-slate-200">輸入妳的電子郵箱</label>
+                <input
+                  id="home-email"
+                  type="email"
+                  required
+                  placeholder="yourname@example.com"
+                  class="w-full px-4 py-3 rounded-xl bg-white/95 text-wf-ink placeholder-slate-400 text-sm focus:outline-none focus:ring-2 focus:ring-wf-gold"
+                />
+                <button type="submit" class="w-full py-3 rounded-xl bg-wf-coral hover:bg-wf-coralDark text-white font-semibold text-sm transition-colors cursor-pointer">
+                  加入漫遇同行信（免費）
+                </button>
+              </form>
+              <p data-newsletter-msg class="hidden mt-3 text-xs text-emerald-300 font-medium">
+                謝謝妳加入！下一封來自 KK 的漫遇來信見。
+              </p>
+              <p class="mt-3 text-[11px] text-slate-300">
+                隨時可以一鍵取消訂閱，我們珍惜妳的信箱與隱私。
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-wf-peach/60 border-t border-wf-border text-wf-muted">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <div class="grid md:grid-cols-12 gap-8 pb-8 border-b border-wf-border">
+        <div class="md:col-span-5 space-y-3">
+          <div class="flex items-center gap-2.5">
+            <div class="w-8 h-8 rounded-full bg-wf-coral text-white flex items-center justify-center font-editorial font-bold text-sm">W</div>
+            <span class="font-editorial font-bold text-lg text-wf-navy">Wanderfeel</span>
+            <span class="text-sm font-bold text-wf-coral">漫遇</span>
+          </div>
+          <p class="text-sm leading-relaxed max-w-sm">
+            KK 的個人生活誌——陪亞洲女性一起規劃退休、探索世界、穩健理財、培養嗜好，在每個階段遇見美好與驚喜。
+          </p>
+        </div>
+
+        <div class="md:col-span-4">
+          <h4 class="text-xs font-bold uppercase tracking-wider text-wf-navy mb-3">四大專欄</h4>
+          <ul class="space-y-2 text-sm">
+            <li><a href="articles/retirement-trial-run.html" class="hover:text-wf-coral transition-colors">退休規劃</a></li>
+            <li><a href="articles/travel-planners-2026.html" class="hover:text-wf-coral transition-colors">深度旅行</a></li>
+            <li><a href="articles/women-finance-cashflow.html" class="hover:text-wf-coral transition-colors">理財自主</a></li>
+            <li><a href="articles/hobbies-everyday-wonder.html" class="hover:text-wf-coral transition-colors">生活嗜好</a></li>
+          </ul>
+        </div>
+
+        <div class="md:col-span-3">
+          <h4 class="text-xs font-bold uppercase tracking-wider text-wf-navy mb-3">關於與聲明</h4>
+          <ul class="space-y-2 text-sm">
+            <li><a href="about.html" class="hover:text-wf-coral transition-colors">關於 KK 與聯絡方式</a></li>
+            <li><a href="disclosure.html" class="hover:text-wf-coral transition-colors">聯盟行銷與免責聲明</a></li>
+            <li><a href="#newsletter" class="hover:text-wf-coral transition-colors">訂閱漫遇同行信</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-3 text-xs">
+        <p>© 2026 Wanderfeel 漫遇 by KK. All rights reserved.</p>
+        <p>部分推薦連結未來可能包含聯盟行銷回饋，不影響妳的購買價格（<a href="disclosure.html" class="underline hover:text-wf-coral">查看詳情</a>）。</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/site.js"></script>
+</body>
+</html>

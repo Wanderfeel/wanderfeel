@@ -1,0 +1,145 @@
+/* Wanderfeel 漫遇 — Shared Styles & Editorial Tokens
+   Palette: Bright & Vibrant Wanderful Energy
+   Warm White #FFFDF9 | Peach Tint #FFF2E6 | Border #F0DFCE
+   Sunlit Coral #D46A5E | Golden Honey #D99B4E | Deep Navy #1E3A4C | Muted Slate #5D6D7E
+*/
+
+:root {
+  --wf-bg: #FFFDF9;
+  --wf-peach: #FFF2E6;
+  --wf-border: #F0DFCE;
+  --wf-coral: #D46A5E;
+  --wf-coral-dark: #BC5549;
+  --wf-gold: #D99B4E;
+  --wf-navy: #1E3A4C;
+  --wf-navy-light: #2B5068;
+  --wf-ink: #1C2833;
+  --wf-muted: #5D6D7E;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--wf-bg);
+}
+
+body {
+  background-color: var(--wf-bg);
+  color: var(--wf-ink);
+  font-family: "Noto Sans TC", "PingFang HK", "PingFang TC", -apple-system, BlinkMacSystemFont, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-editorial {
+  font-family: "Playfair Display", "Noto Serif TC", Georgia, "Songti TC", serif;
+}
+
+/* Reading Progress Bar (Article Pages) */
+#reading-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 3px;
+  width: 0%;
+  background: linear-gradient(90deg, var(--wf-coral), var(--wf-gold));
+  z-index: 100;
+  transition: width 0.1s ease-out;
+}
+
+/* Editorial Prose Typography */
+.wf-prose p {
+  margin-bottom: 1.35rem;
+  line-height: 1.9;
+  color: #2C3A47;
+  font-size: 1.05rem;
+}
+
+.wf-prose h2 {
+  font-family: "Noto Serif TC", Georgia, serif;
+  font-weight: 700;
+  font-size: 1.6rem;
+  line-height: 1.4;
+  color: var(--wf-navy);
+  margin-top: 2.5rem;
+  margin-bottom: 1rem;
+  padding-bottom: 0.45rem;
+  border-bottom: 2px solid var(--wf-peach);
+}
+
+.wf-prose h3 {
+  font-family: "Noto Serif TC", Georgia, serif;
+  font-weight: 700;
+  font-size: 1.25rem;
+  color: var(--wf-navy);
+  margin-top: 1.85rem;
+  margin-bottom: 0.75rem;
+}
+
+.wf-prose ul,
+.wf-prose ol {
+  margin-bottom: 1.4rem;
+  padding-left: 1.4rem;
+  color: #2C3A47;
+}
+
+.wf-prose ul {
+  list-style-type: disc;
+}
+
+.wf-prose ol {
+  list-style-type: decimal;
+}
+
+.wf-prose li {
+  margin-bottom: 0.55rem;
+  line-height: 1.8;
+}
+
+.wf-prose blockquote {
+  border-left: 4px solid var(--wf-coral);
+  background-color: var(--wf-peach);
+  padding: 1.1rem 1.35rem;
+  border-radius: 0 1rem 1rem 0;
+  margin: 1.75rem 0;
+  color: var(--wf-navy);
+  font-style: normal;
+}
+
+/* Filter Pill Active State */
+.pillar-filter-btn {
+  transition: all 0.2s ease;
+}
+
+.pillar-filter-btn.is-active {
+  background-color: var(--wf-navy);
+  color: #FFFFFF;
+  border-color: var(--wf-navy);
+  box-shadow: 0 6px 16px rgba(30, 58, 76, 0.16);
+}
+
+/* Subtle Card Hover */
+.wf-card {
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.wf-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 18px 34px -14px rgba(30, 58, 76, 0.14);
+  border-color: #E2C7AE;
+}
+
+/* Affiliate Recommendation Badge & Card */
+.affiliate-card {
+  background: linear-gradient(180deg, #FFFFFF 0%, #FFF9F3 100%);
+  border: 1px solid var(--wf-border);
+}
+
+.affiliate-btn {
+  background-color: var(--wf-coral);
+  color: #FFFFFF;
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.affiliate-btn:hover {
+  background-color: var(--wf-coral-dark);
+  transform: translateY(-1px);
+}
